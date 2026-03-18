@@ -1,0 +1,20 @@
+# GlowTerm Default Configuration
+
+[window]
+title = "GlowTerm"
+width = 1280
+height = 720
+
+[font]
+family = "monospace"
+size = 16.0
+line_height = 1.4
+
+[colors]
+background = "#0a0a1a"
+foreground = "#e0e0e0"
+cursor = "#00ff88"
+
+[performance]
+target_fps = 120
+vsync = true

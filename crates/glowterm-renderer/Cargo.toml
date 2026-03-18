@@ -1,0 +1,10 @@
+[package]
+name = "glowterm-renderer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = "25"
+glyphon = "0.9"
+winit = "0.30"
+log = "0.4"
